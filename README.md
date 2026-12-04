@@ -11,7 +11,7 @@ A PlayStation 5 store with its own download engine. macOS on a graphics card App
 - **Low-level work:** virtual machines, Vulkan graphics, video pipelines, and downloads that survive a power cut.
 - **AI that does a job:** coding agents, kill detection in gameplay, and tutors that guide instead of giving answers.
 
-**Ten projects, all shown below.** Each has its own page with screenshots, how it works, the hard parts, and an honest list of what isn't finished. The code stays private.
+**Nine projects, all shown below.** Each has its own page with screenshots, how it works, the hard parts, and an honest list of what isn't finished. The code stays private.
 
 | Project | What it is | What's inside |
 |---|---|---|
@@ -24,7 +24,6 @@ A PlayStation 5 store with its own download engine. macOS on a graphics card App
 | **[BruinLab](https://github.com/X3KLE/BruinLab)** | A hands-on course about AI | React, eight interactive labs, Hono API |
 | **[BruinQuest](https://github.com/X3KLE/BruinQuest)** | A cybersecurity course with an AI tutor | React, Express, MongoDB, 40 API routes |
 | **[Outlook Team Manager](https://github.com/X3KLE/Outlook-Team-Manager)** | Many Outlook mailboxes in one window | Electron, Node.js, Microsoft Graph, encrypted tokens |
-| **[SynapseLearning](https://github.com/X3KLE/SynapseLearning)** | An AI course for high school students | Astro, TypeScript, hand-built design system |
 
 ---
 
@@ -207,24 +206,6 @@ You learn by breaking things. One lab trains a model that scores 75% until you f
 It's a personal tool. Accounts are added by an automated sign-in that uses a saved list of logins, which its page explains.
 
 **Electron · Node.js · Express · Microsoft Graph** · **[See the full project →](https://github.com/X3KLE/Outlook-Team-Manager)**
-
----
-
-## [SynapseLearning](https://github.com/X3KLE/SynapseLearning)
-
-**An AI course designed to feel like a good magazine instead of a textbook.**
-
-[![The temperature slider changing how likely each word is](images/synapselearning-temperature.gif)](https://github.com/X3KLE/SynapseLearning)
-
-The Next-Token Explorer lets you move the "temperature" and watch an AI's word choices go from predictable to random, using the same kind of math real models use.
-
-- **Designed by hand:** separate light and dark themes, with no templates or website builders.
-- **Private by design:** there are no accounts, and progress stays in your browser. A backup code moves it to another device.
-- **Checked automatically:** lessons are validated when the site builds, every internal link is tested, and 42 automated tests pass.
-
-This one is early. The design, the progress system, the first lesson and the first lab are done, out of sixteen planned lessons.
-
-**Astro · TypeScript · MDX · Vercel** · **[See the full project →](https://github.com/X3KLE/SynapseLearning)**
 
 ---
 
