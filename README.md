@@ -230,7 +230,7 @@ This one is early. The design, the progress system, the first lesson and the fir
 
 ## How I work
 
-I pick the problems, design the products and test them on real hardware. I build with AI coding tools, including Claude, and they wrote a lot of the code in these projects.
+I pick the problems, design the products, and test them on real hardware. I make the architecture and design calls, debug what breaks, and decide what ships. I use AI tools the way most engineers use an IDE — they speed up the work, but the decisions and the final product are mine.
 
 ## Get in touch
 
