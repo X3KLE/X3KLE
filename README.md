@@ -11,7 +11,7 @@ A PlayStation 5 store with its own download engine. macOS on a graphics card App
 - **Low-level work:** virtual machines, Vulkan graphics, video pipelines, and downloads that survive a power cut.
 - **AI that does a job:** coding agents, kill detection in gameplay, and tutors that guide instead of giving answers.
 
-**Ten projects, all shown below.** Each has its own page with screenshots, how it works, the hard parts, and an honest list of what isn't finished. The code stays private.
+**Ten projects, all shown below.** Each has its own page with screenshots, how it works, the hard parts, and an honest list of what isn't finished. The project code stays private — three pieces of it ship as MIT packages on npm, under the table.
 
 | Project | What it is | What's inside |
 |---|---|---|
@@ -25,6 +25,14 @@ A PlayStation 5 store with its own download engine. macOS on a graphics card App
 | **[BruinQuest](https://github.com/X3KLE/BruinQuest)** | A cybersecurity course with an AI tutor | React, Express, MongoDB, 40 API routes |
 | **[Outlook Team Manager](https://github.com/X3KLE/Outlook-Team-Manager)** | Many Outlook mailboxes in one window | Electron, Node.js, Microsoft Graph, encrypted tokens |
 | **[SynapseLearning](https://github.com/X3KLE/SynapseLearning)** | An AI course for high school students | Astro, TypeScript, hand-built design system |
+
+**Open source.** Three pieces of these projects are published, MIT, with the source and tests in the open:
+
+| Package | What it does | Tests |
+|---|---|---|
+| **[electron-hardening](https://github.com/X3KLE/electron-hardening)** | `npm i electron-hardening` — locked-down Electron defaults, an origin-checked IPC router, and a static audit CLI with SARIF output. Zero dependencies | 119 unit, 34 inside real Electron |
+| **[orbit-agent-core](https://github.com/X3KLE/orbit-agent-core)** | `npm i orbit-agent-core` — the agent loop from Orbit IDE, headless: permission policies, per-turn undo, parallel sub-agents with file locks, MCP wiring | 49 |
+| **[clipforge-audio](https://github.com/X3KLE/clipforge-audio)** | `npm i clipforge-audio` — gunshot detection against each recording's own noise floor, beat and drop tracking, beat-synced FFmpeg cuts | 45 |
 
 ---
 
